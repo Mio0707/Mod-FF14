@@ -13,5 +13,14 @@
   "FF14COMBO-REDEMPTION_SWORD_POWER.smartDescription": "At the start of your next turn, deal {RetaliationDamage} damage to {TargetName}.",
   "FF14COMBO-REQUIESCAT_PRAYER_POWER.title": "Requiescat Prayer",
   "FF14COMBO-REQUIESCAT_PRAYER_POWER.description": "Allows Requiescat blades to be played. Decreases by 1 at the end of your turn.",
-  "FF14COMBO-REQUIESCAT_PRAYER_POWER.smartDescription": "Allows Requiescat blades to be played. Decreases by 1 at the end of your turn."
+  "FF14COMBO-REQUIESCAT_PRAYER_POWER.smartDescription": "Allows Requiescat blades to be played. Decreases by 1 at the end of your turn.",
+  "FF14COMBO-SENTINEL_POWER.title": "Sentinel",
+  "FF14COMBO-SENTINEL_POWER.description": "Take 25% less damage from enemies. Decreases by 1 at the end of the enemy turn.",
+  "FF14COMBO-SENTINEL_POWER.smartDescription": "Take 25% less damage from enemies. Decreases by 1 at the end of the enemy turn.",
+  "FF14COMBO-COVER_POWER.title": "Cover",
+  "FF14COMBO-COVER_POWER.description": "Take all enemy Attack damage that protected allies would receive.",
+  "FF14COMBO-COVER_POWER.smartDescription": "Take all enemy Attack damage that protected allies would receive.",
+  "FF14COMBO-COVERED_POWER.title": "Covered",
+  "FF14COMBO-COVERED_POWER.description": "All enemy Attack damage you would receive is transferred to your protector.",
+  "FF14COMBO-COVERED_POWER.smartDescription": "All enemy Attack damage you would receive is transferred to your protector."
 }

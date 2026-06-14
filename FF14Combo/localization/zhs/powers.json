@@ -13,5 +13,14 @@
   "FF14COMBO-REDEMPTION_SWORD_POWER.smartDescription": "下回合开始时，对{TargetName}造成{RetaliationDamage}点伤害。",
   "FF14COMBO-REQUIESCAT_PRAYER_POWER.title": "安魂祈祷",
   "FF14COMBO-REQUIESCAT_PRAYER_POWER.description": "允许打出安魂剑技。你的回合结束时减少1层。",
-  "FF14COMBO-REQUIESCAT_PRAYER_POWER.smartDescription": "允许打出安魂剑技。你的回合结束时减少1层。"
+  "FF14COMBO-REQUIESCAT_PRAYER_POWER.smartDescription": "允许打出安魂剑技。你的回合结束时减少1层。",
+  "FF14COMBO-SENTINEL_POWER.title": "预警",
+  "FF14COMBO-SENTINEL_POWER.description": "受到的敌人伤害减少25%。敌方回合结束时减少1层。",
+  "FF14COMBO-SENTINEL_POWER.smartDescription": "受到的敌人伤害减少25%。敌方回合结束时减少1层。",
+  "FF14COMBO-COVER_POWER.title": "保护",
+  "FF14COMBO-COVER_POWER.description": "承担被保护玩家将受到的所有敌方攻击伤害。",
+  "FF14COMBO-COVER_POWER.smartDescription": "承担被保护玩家将受到的所有敌方攻击伤害。",
+  "FF14COMBO-COVERED_POWER.title": "被保护",
+  "FF14COMBO-COVERED_POWER.description": "自身将受到的所有敌方攻击伤害转移至保护者承受。",
+  "FF14COMBO-COVERED_POWER.smartDescription": "自身将受到的所有敌方攻击伤害转移至保护者承受。"
 }

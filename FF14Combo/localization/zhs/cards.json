@@ -30,5 +30,20 @@
   "FF14COMBO-RIOT_BLADE_CARD.title": "暴怒剑",
   "FF14COMBO-RIOT_BLADE_CARD.description": "造成!D!点伤害。获得2点活力。获得1层连击。",
   "FF14COMBO-STRIKE_KNIGHT_CARD.title": "打击",
-  "FF14COMBO-STRIKE_KNIGHT_CARD.description": "造成!D!点伤害。"
+  "FF14COMBO-STRIKE_KNIGHT_CARD.description": "造成!D!点伤害。",
+  "FF14COMBO-PRAYER_CARD.title": "祈祷",
+  "FF14COMBO-PRAYER_CARD.description": "本回合获得!StrengthPower!点力量。从弃牌堆中选择!Cards!张牌加入手牌。",
+  "FF14COMBO-PRAYER_CARD.selectionScreenPrompt": "选择一张牌加入手牌。",
+  "FF14COMBO-LOW_BLOW_CARD.title": "下踢",
+  "FF14COMBO-LOW_BLOW_CARD.description": "消耗1张牌。抽!Cards!张牌。",
+  "FF14COMBO-GUARDIAN_CARD.title": "极致防御",
+  "FF14COMBO-GUARDIAN_CARD.description": "获得!B!点格挡。下回合获得!BlockNextTurn!点格挡。",
+  "FF14COMBO-PASSAGE_OF_ARMS_CARD.title": "武装戍卫",
+  "FF14COMBO-PASSAGE_OF_ARMS_CARD.description": "所有玩家获得!B!点格挡。对所有敌人施加!WeakPower!层虚弱。",
+  "FF14COMBO-SHELTRON_CARD.title": "盾阵",
+  "FF14COMBO-SHELTRON_CARD.description": "消耗。获得!B!点格挡。",
+  "FF14COMBO-SENTINEL_CARD.title": "预警",
+  "FF14COMBO-SENTINEL_CARD.description": "获得!B!点格挡。所有玩家获得!SentinelPower!层预警。",
+  "FF14COMBO-COVER_CARD.title": "保护",
+  "FF14COMBO-COVER_CARD.description": "本回合承担一名队友将受到的所有敌方攻击伤害。"
 }

@@ -30,5 +30,20 @@
   "FF14COMBO-RIOT_BLADE_CARD.title": "Riot Blade",
   "FF14COMBO-RIOT_BLADE_CARD.description": "Deal !D! damage. Gain 2 Vigor. Gain 1 Combo.",
   "FF14COMBO-STRIKE_KNIGHT_CARD.title": "Strike",
-  "FF14COMBO-STRIKE_KNIGHT_CARD.description": "Deal !D! damage."
+  "FF14COMBO-STRIKE_KNIGHT_CARD.description": "Deal !D! damage.",
+  "FF14COMBO-PRAYER_CARD.title": "Prayer",
+  "FF14COMBO-PRAYER_CARD.description": "Gain !StrengthPower! Strength this turn. Choose !Cards! card from your discard pile and add it to your hand.",
+  "FF14COMBO-PRAYER_CARD.selectionScreenPrompt": "Choose a card to add to your hand.",
+  "FF14COMBO-LOW_BLOW_CARD.title": "Low Blow",
+  "FF14COMBO-LOW_BLOW_CARD.description": "Exhaust 1 card. Draw !Cards! cards.",
+  "FF14COMBO-GUARDIAN_CARD.title": "Guardian",
+  "FF14COMBO-GUARDIAN_CARD.description": "Gain !B! Block. Next turn, gain !BlockNextTurn! Block.",
+  "FF14COMBO-PASSAGE_OF_ARMS_CARD.title": "Passage of Arms",
+  "FF14COMBO-PASSAGE_OF_ARMS_CARD.description": "ALL players gain !B! Block. Apply !WeakPower! Weak to ALL enemies.",
+  "FF14COMBO-SHELTRON_CARD.title": "Sheltron",
+  "FF14COMBO-SHELTRON_CARD.description": "Exhaust. Gain !B! Block.",
+  "FF14COMBO-SENTINEL_CARD.title": "Sentinel",
+  "FF14COMBO-SENTINEL_CARD.description": "Gain !B! Block. ALL players gain !SentinelPower! Sentinel.",
+  "FF14COMBO-COVER_CARD.title": "Cover",
+  "FF14COMBO-COVER_CARD.description": "Take all enemy Attack damage that an ally would receive this turn."
 }
